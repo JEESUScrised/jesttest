@@ -1,0 +1,13 @@
+{
+  "name": "peresdacha-testing",
+  "version": "1.0.0",
+  "description": "Тесты для проекта Hysteria/DivineVPN: 10 юнит-тестов + 2 функциональных (Jest)",
+  "scripts": {
+    "test": "jest",
+    "test:coverage": "jest --coverage"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "license": "MIT"
+}
